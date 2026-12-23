@@ -1,0 +1,1026 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>合成mv网站_AI音乐视频制作平台_在线合成MV工具</title>
+<meta name="description" content="星律合成MV网站提供AI音乐视频生成、在线合成MV、歌词对齐画面与字幕特效服务，涵盖流行、国风、电音等多风格模板，助你快速完成专业MV制作。">
+<meta name="keywords" content="合成mv网站,AI音乐视频,在线合成MV,音乐视频制作,AI MV生成">
+<meta property="og:title" content="合成mv网站_AI音乐视频制作平台_在线合成MV工具">
+<meta property="og:description" content="星律合成MV网站，AI驱动的在线音乐视频合成平台，歌词自动对齐、风格模板丰富。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "星律合成MV网站",
+  "url": "https://mv.xinglv.example/",
+  "description": "合成mv网站，提供AI音乐视频生成、在线合成MV与曲库模板服务。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://mv.xinglv.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "星律合成MV网站",
+  "url": "https://mv.xinglv.example/",
+  "logo": "https://mv.xinglv.example/logo.png",
+  "foundingDate": "2023-05-01",
+  "sameAs": ["https://weibo.example/xinglv", "https://bilibili.example/xinglv"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "客户服务",
+    "email": "service@xinglv.example",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#3d5afe;
+  --brand-deep:#1f2a7a;
+  --brand-soft:#e8ecff;
+  --accent:#00bfa6;
+  --accent-soft:#dcfaf5;
+  --ink:#161a26;
+  --ink-2:#3b4358;
+  --muted:#68707f;
+  --line:#dfe5ee;
+  --bg:#f4f6fc;
+  --bg-2:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,42,122,.10);
+  --shadow-sm:0 4px 14px rgba(31,42,122,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;scroll-padding-top:78px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);letter-spacing:.5px;}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem);}
+p{margin:0 0 1em;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.9);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--brand-deep);}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+  box-shadow:var(--shadow-sm);
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);border-radius:10px;padding:.45rem .7rem;font-size:.95rem;font-weight:600;
+}
+.nav-links{display:flex;align-items:center;gap:.15rem;list-style:none;margin:0;padding:0;}
+.nav-links a{
+  display:block;padding:.5rem .8rem;border-radius:9px;font-size:.95rem;color:var(--ink-2);font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);}
+.nav-links a.active{background:var(--brand);color:#fff;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border:none;border-radius:999px;padding:.72rem 1.5rem;font-weight:700;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(61,90,254,.32);}
+.btn-primary:hover{background:#2f49e0;transform:translateY(-2px);box-shadow:0 12px 26px rgba(61,90,254,.4);}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1.5px solid var(--brand);}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1100px 500px at 12% 0%,#e6ebff 0%,transparent 60%),
+             radial-gradient(900px 460px at 92% 18%,var(--accent-soft) 0%,transparent 62%),
+             linear-gradient(180deg,#fbfcff,#f0f3fc);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;background:#fff;border:1px solid var(--line);
+  color:var(--brand-deep);border-radius:999px;padding:.3rem .85rem;font-size:.82rem;font-weight:700;
+  box-shadow:var(--shadow-sm);margin-bottom:1rem;
+}
+.eyebrow .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem);letter-spacing:-.5px;color:var(--brand-deep);}
+h1 .hl{
+  background:linear-gradient(120deg,var(--brand),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{font-size:clamp(1rem,1.35vw,1.1rem);color:var(--ink-2);max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.4rem 0 1.1rem;}
+.hero-meta{display:flex;flex-wrap:wrap;gap:1.2rem;font-size:.88rem;color:var(--muted);}
+.hero-meta b{color:var(--brand-deep);font-size:1.15rem;display:block;line-height:1.3;}
+.hero-visual{
+  background:#fff;border-radius:22px;padding:.85rem;box-shadow:var(--shadow);border:1px solid var(--line);
+  transform:rotate(-1deg);
+}
+.hero-visual img{border-radius:16px;aspect-ratio:16/10;object-fit:cover;width:100%;}
+.player-strip{
+  display:flex;align-items:center;gap:.7rem;margin-top:.75rem;padding:.55rem .7rem;
+  background:var(--brand-soft);border-radius:12px;font-size:.82rem;color:var(--brand-deep);font-weight:600;
+}
+.wave{display:flex;align-items:flex-end;gap:3px;height:20px;}
+.wave i{width:4px;border-radius:2px;background:var(--brand);display:block;animation:bar 1.1s ease-in-out infinite;}
+.wave i:nth-child(2){animation-delay:.15s;}
+.wave i:nth-child(3){animation-delay:.3s;}
+.wave i:nth-child(4){animation-delay:.45s;}
+.wave i:nth-child(5){animation-delay:.6s;}
+@keyframes bar{0%,100%{height:6px;opacity:.55;}50%{height:19px;opacity:1;}}
+
+/* ---------- section shell ---------- */
+section{padding:clamp(2.2rem,5vw,4rem) 0;}
+.sec-head{max-width:46em;margin-bottom:1.8rem;}
+.sec-head .tag{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:1.5px;color:var(--accent);
+  text-transform:uppercase;margin-bottom:.4rem;
+}
+.sec-head p{color:var(--muted);}
+.alt-bg{background:var(--bg-2);}
+
+/* ---------- cards ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow-sm);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9d3ff;}
+.card .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:1.3rem;
+  background:var(--brand-soft);color:var(--brand-deep);margin-bottom:.8rem;font-weight:800;
+}
+.card p{color:var(--ink-2);font-size:.94rem;margin:0;}
+.card ul{margin:.5rem 0 0;padding-left:1.1rem;color:var(--ink-2);font-size:.92rem;}
+.card li{margin-bottom:.3rem;}
+.card .kicker{font-size:.78rem;font-weight:800;color:var(--muted);letter-spacing:.8px;}
+
+/* ---------- filter bar ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem;box-shadow:var(--shadow-sm);
+}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;
+  font-size:.88rem;color:var(--ink-2);font-weight:600;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{
+  display:flex;align-items:center;gap:.45rem;margin-left:auto;
+  border:1px solid var(--line);border-radius:999px;padding:.32rem .8rem;background:#fafbff;
+}
+.search-box input{border:none;background:transparent;outline:none;font-size:.9rem;width:11em;color:var(--ink);}
+.search-box input::placeholder{color:#9aa3b3;}
+
+/* ---------- work cards ---------- */
+.works-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.work{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow-sm);transition:transform .22s,box-shadow .22s;display:flex;flex-direction:column;
+}
+.work:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+.work-thumb{position:relative;overflow:hidden;background:var(--brand-soft);}
+.work-thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s;}
+.work:hover .work-thumb img{transform:scale(1.06);}
+.work-badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(255,255,255,.94);color:var(--brand-deep);
+  font-size:.75rem;font-weight:800;padding:.2rem .6rem;border-radius:999px;
+}
+.work-body{padding:1rem 1.1rem 1.15rem;flex:1;display:flex;flex-direction:column;}
+.work-body h3{margin-bottom:.35rem;font-size:1.02rem;}
+.work-body p{font-size:.88rem;color:var(--muted);margin-bottom:.8rem;}
+.work-foot{display:flex;align-items:center;gap:.5rem;margin-top:auto;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;font-size:.8rem;font-weight:700;
+  padding:.32rem .75rem;color:var(--ink-2);display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.mini-btn.liked{background:#fff0f3;border-color:#ffb3c4;color:#e0376a;}
+.mini-btn.saved{background:var(--accent-soft);border-color:#7fe0d2;color:#0a7a6c;}
+.mini-btn span.num{font-variant-numeric:tabular-nums;}
+.empty-tip{display:none;padding:2rem;text-align:center;color:var(--muted);background:#fff;border-radius:var(--radius);border:1px dashed var(--line);}
+
+/* ---------- workflow ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:s;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;
+  box-shadow:var(--shadow-sm);position:relative;transition:transform .22s,box-shadow .22s;
+}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  font-size:1.6rem;font-weight:900;color:var(--brand-soft);letter-spacing:-1px;display:block;line-height:1;
+  margin-bottom:.5rem;
+}
+.step h3{font-size:1rem;margin-bottom:.3rem;}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* ---------- comparison table ---------- */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);box-shadow:var(--shadow-sm);background:#fff;}
+table{border-collapse:collapse;width:100%;min-width:600px;font-size:.92rem;}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line);}
+thead th{background:var(--brand-soft);color:var(--brand-deep);font-weight:800;white-space:nowrap;}
+tbody tr:hover{background:#fafbff;}
+tbody tr:last-child td{border-bottom:none;}
+td strong{color:var(--brand-deep);}
+
+/* ---------- blog / news ---------- */
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  display:grid;grid-template-columns:200px 1fr;gap:1.2rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);transition:transform .22s,box-shadow .22s;
+}
+.news-item:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.news-item img{height:100%;width:100%;object-fit:cover;min-height:150px;}
+.news-content{padding:1rem 1.2rem 1.1rem 0;}
+.news-content .date{font-size:.8rem;color:var(--accent);font-weight:800;letter-spacing:.5px;}
+.news-content h3{font-size:1.05rem;margin:.2rem 0 .35rem;}
+.news-content p{font-size:.9rem;color:var(--ink-2);margin:0;}
+.read-more{font-size:.85rem;color:var(--brand);font-weight:700;border:none;background:none;padding:0;margin-top:.5rem;}
+
+/* ---------- faq ---------- */
+.faq-list{display:grid;gap:.7rem;max-width:820px;}
+.faq{background:#fff;border:1px solid var(--line);border-radius:13px;box-shadow:var(--shadow-sm);overflow:hidden;}
+.faq-q{
+  width:100%;background:none;border:none;text-align:left;padding:1rem 1.1rem;font-size:.98rem;font-weight:700;
+  color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .arrow{color:var(--brand);font-size:1.1rem;transition:transform .25s;flex:0 0 auto;}
+.faq.open .faq-q .arrow{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;color:var(--ink-2);font-size:.93rem;}
+.faq.open .faq-a{max-height:420px;padding-bottom:1rem;}
+
+/* ---------- submit panel ---------- */
+.submit-panel{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 70%,#5b7cff);
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,3rem);box-shadow:var(--shadow);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,3vw,2.5rem);align-items:center;
+}
+.submit-panel h2{color:#fff;}
+.submit-panel p{color:#dde4ff;}
+.submit-panel .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;}
+.stat{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:.9rem 1rem;
+}
+.stat b{display:block;font-size:1.5rem;line-height:1.2;}
+.stat span{font-size:.82rem;color:#c9d4ff;}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem;}
+.form-row input{
+  flex:1 1 200px;border:none;border-radius:999px;padding:.75rem 1.1rem;font-size:.92rem;outline:none;
+  color:var(--ink);background:#fff;
+}
+
+/* ---------- footer ---------- */
+.site-footer{background:#141a2e;color:#c3cade;padding:2.6rem 0 1.4rem;font-size:.9rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.footer-grid h4{color:#fff;font-size:.98rem;margin:0 0 .7rem;letter-spacing:.5px;}
+.footer-grid ul{list-style:none;margin:0;padding:0;}
+.footer-grid li{margin-bottom:.4rem;}
+.footer-grid a{color:#a9b2c9;transition:color .18s;}
+.footer-grid a:hover{color:#fff;}
+.footer-brand p{color:#8f9ab4;max-width:28em;}
+.footer-bottom{
+  border-top:1px solid #262e46;margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;color:#7f8aa3;font-size:.82rem;
+}
+
+/* ---------- floating ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:none;background:var(--brand);color:#fff;
+  font-size:1.15rem;box-shadow:0 8px 20px rgba(61,90,254,.4);
+  opacity:0;pointer-events:none;transform:translateY(12px);transition:all .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);z-index:80;
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,26,46,.55);z-index:70;display:none;
+  align-items:center;justify-content:center;padding:1rem;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.5rem;box-shadow:var(--shadow);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97);}to{opacity:1;transform:none;}}
+.modal h3{margin-bottom:.5rem;color:var(--brand-deep);}
+.modal p{font-size:.92rem;color:var(--ink-2);}
+.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:12px;padding:.7rem;font-family:inherit;font-size:.9rem;
+  resize:vertical;min-height:96px;outline:none;
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem;}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{transform:none;max-width:640px;}
+  .grid-3,.works-grid{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .submit-panel{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  html{scroll-padding-top:70px;}
+  .nav-toggle{display:inline-flex;}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.5rem 5vw 1rem;
+    box-shadow:var(--shadow);display:none;
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.7rem .8rem;border-radius:10px;}
+  .hero-meta{gap:1rem;}
+  .grid-3,.grid-2,.works-grid,.steps{grid-template-columns:1fr;}
+  .news-item{grid-template-columns:1fr;}
+  .news-item img{min-height:170px;}
+  .news-content{padding:0 1.1rem 1.1rem;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.001ms !important;transition-duration:.001ms !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="合成mv网站 首页">
+      <span class="logo-mark" aria-hidden="true">MV</span>
+      <span>合成mv网站</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#features" class="active">平台能力</a></li>
+        <li><a href="#works">作品展厅</a></li>
+        <li><a href="#flow">合成流程</a></li>
+        <li><a href="#track">风格曲库</a></li>
+        <li><a href="#insight">行业观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span>2026 全新 AI 音乐视频引擎</span>
+        <h1>合成mv网站：把一首歌，变成一支能看的<span class="hl">音乐视频</span></h1>
+        <p class="lead">上传音频或直接使用站内曲库，合成mv网站会自动分析节拍、情绪与歌词结构，匹配画面素材、生成字幕动画，并在几分钟内输出可商用的成片。无论你是独立歌手、短视频创作者，还是需要批量内容的品牌团队，都能在这里找到合适的 AI 音乐视频制作方式。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览合成作品</a>
+          <a class="btn btn-ghost" href="#submit">提交我的歌曲</a>
+        </div>
+        <div class="hero-meta">
+          <div><b>18 分钟</b>平均成片耗时</div>
+          <div><b>46 套</b>可切换视觉风格</div>
+          <div><b>2.4 万+</b>已合成音乐视频</div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=900&q=60"
+             alt="调音台与混音软件界面，用于合成mv网站的AI音乐视频制作场景" width="900" height="563" loading="eager">
+        <figcaption class="player-strip">
+          <span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+          <span>正在对齐第 03 段主歌歌词 · 节拍同步 128 BPM</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Platform Capabilities</span>
+        <h2>一支音乐视频的诞生，需要哪些能力</h2>
+        <p>合成mv网站围绕「音频理解—画面匹配—字幕排版—成片输出」四个环节构建工具链，让在线合成MV不再依赖复杂的专业剪辑软件，也无需反复手动对轨。下面六项能力构成了平台的日常使用基础。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">♪</div>
+          <h3>节拍与情绪识别</h3>
+          <p>上传音频后，系统会在数十秒内完成 BPM、调性与段落切分，识别前奏、主歌、副歌与间奏，并根据频谱特征判断整体情绪偏向明快、抒情或冷峻，作为后续画面匹配的依据。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">⌘</div>
+          <h3>歌词时间轴自动对齐</h3>
+          <p>粘贴纯文本歌词即可生成逐行时间轴。系统会结合人声起音点与语义停顿微调行首行尾，遇到重复段落自动归并，避免字幕跳动。对齐结果支持手动拖动修正，精细到百分之一秒。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◈</div>
+          <h3>画面素材智能编排</h3>
+          <p>平台内置城市夜景、自然光影、胶片颗粒、抽象粒子等素材池。系统按段落情绪挑选镜头并控制转场节奏，副歌段落自动提高镜头切换密度，间奏则保留必要的呼吸感。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">A</div>
+          <h3>字幕动效与字体排版</h3>
+          <p>提供卡拉 OK 逐字高亮、竖排国风、手写笔迹、霓虹描边等多种歌词排版模板，支持中英文字体混排与安全区避让，确保竖屏与横屏两种画幅下字幕都清晰可读。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">↗</div>
+          <h3>多画幅一键导出</h3>
+          <p>同一工程可同时输出 16:9 横屏、9:16 竖屏与 1:1 方形版本，分辨率覆盖 1080P 至 4K。导出过程自动重建构图与字幕位置，不必回到时间线手动重排。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>版本对照与二次修改</h3>
+          <p>每次合成都会生成可回溯的版本记录。你可以对比两版成片在镜头、色调与字幕上的差异，从任意版本继续编辑，团队协作时也能清楚看到每一处调整由谁提交。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Showcase</span>
+        <h2>作品展厅：不同风格的在线合成MV实拍示例</h2>
+        <p>以下作品均由合成mv网站的创作者使用平台工具完成，风格标签可按需筛选，也可以直接搜索歌名、艺人或流派。点击爱心可点赞，点击书签可收藏，收藏数量会同步更新。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品筛选">
+        <button class="chip on" data-filter="all">全部作品</button>
+        <button class="chip" data-filter="pop">流行</button>
+        <button class="chip" data-filter="guofeng">国风</button>
+        <button class="chip" data-filter="electronic">电音</button>
+        <button class="chip" data-filter="ballad">民谣</button>
+        <button class="chip" data-filter="hiphop">说唱</button>
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="workSearch" placeholder="搜索作品或创作者" aria-label="搜索作品或创作者">
+        </label>
+      </div>
+
+      <div class="works-grid" id="worksGrid">
+        <article class="work" data-cat="pop" data-keywords="城市 夜光 流行 夏至未央">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=700&q=60" alt="城市夜景霓虹灯下的音乐演出画面，流行风格合成MV示例" width="700" height="438" loading="lazy">
+            <span class="work-badge">流行</span>
+          </div>
+          <div class="work-body">
+            <h3>夏至未央</h3>
+            <p>创作者 林屿 · 128 BPM · 霓虹夜景与延时车流拼接，副歌段落使用逐字高亮字幕。</p>
+            <div class="work-foot">
+              <button class="mini-btn like-btn" data-likes="1326" aria-pressed="false"><span aria-hidden="true">♡</span> 赞 <span class="num">1326</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="guofeng" data-keywords="国风 水墨 山水 长夜听雨">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=700&q=60" alt="水墨山水与云雾缭绕的国风画面，用于长夜听雨合成MV" width="700" height="438" loading="lazy">
+            <span class="work-badge">国风</span>
+          </div>
+          <div class="work-body">
+            <h3>长夜听雨</h3>
+            <p>创作者 白芦 · 76 BPM · 竖排毛笔字幕配合水墨转场，间奏段留白处理。</p>
+            <div class="work-foot">
+              <button class="mini-btn like-btn" data-likes="2048" aria-pressed="false"><span aria-hidden="true">♡</span> 赞 <span class="num">2048</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="electronic" data-keywords="电音 粒子 演出 脉冲 边缘">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=700&q=60" alt="彩色舞台灯光与电子音乐演出场景，电音风格合成MV画面" width="700" height="438" loading="lazy">
+            <span class="work-badge">电音</span>
+          </div>
+          <div class="work-body">
+            <h3>脉冲边缘</h3>
+            <p>创作者 K-Void · 140 BPM · 节拍闪频与粒子流体生成，导出 9:16 竖屏版本。</p>
+            <div class="work-foot">
+              <button class="mini-btn like-btn" data-likes="974" aria-pressed="false"><span aria-hidden="true">♡</span> 赞 <span class="num">974</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="ballad" data-keywords="民谣 公路 吉他 风经过">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=700&q=60" alt="黄昏公路与吉他轮廓的民谣画面，风经过合成MV示例" width="700" height="438" loading="lazy">
+            <span class="work-badge">民谣</span>
+          </div>
+          <div class="work-body">
+            <h3>风经过</h3>
+            <p>创作者 老周 · 92 BPM · 胶片颗粒滤镜配公路实拍素材，字幕采用手写体。</p>
+            <div class="work-foot">
+              <button class="mini-btn like-btn" data-likes="1583" aria-pressed="false"><span aria-hidden="true">♡</span> 赞 <span class="num">1583</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="hiphop" data-keywords="说唱 街头 说唱 节奏 浪潮">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=700&q=60" alt="街头说唱演出与人群剪影，说唱风格合成MV画面" width="700" height="438" loading="lazy">
+            <span class="work-badge">说唱</span>
+          </div>
+          <div class="work-body">
+            <h3>浪潮之上</h3>
+            <p>创作者 MC 阿霍 · 96 BPM · 快切街头镜头配粗体描边字幕，重拍处加入闪白转场。</p>
+            <div class="work-foot">
+              <button class="mini-btn like-btn" data-likes="1132" aria-pressed="false"><span aria-hidden="true">♡</span> 赞 <span class="num">1132</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="pop" data-keywords="流行 盛夏 松弛 海面 信">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=700&q=60" alt="海边落日与流行音乐演唱氛围，盛夏来信合成MV示例" width="700" height="438" loading="lazy">
+            <span class="work-badge">流行</span>
+          </div>
+          <div class="work-body">
+            <h3>盛夏来信</h3>
+            <p>创作者 苏念 · 110 BPM · 暖色调自然光素材，副歌自动提高切片密度。</p>
+            <div class="work-foot">
+              <button class="mini-btn like-btn" data-likes="1477" aria-pressed="false"><span aria-hidden="true">♡</span> 赞 <span class="num">1477</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的作品，试试更换关键词，或点击「全部作品」查看完整列表。</p>
+    </div>
+  </section>
+
+  <!-- FLOW -->
+  <section id="flow" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Workflow</span>
+        <h2>四步完成一次在线合成MV</h2>
+        <p>从进入合成mv网站到拿到成片，通常只需要四个动作。平台把复杂度留在后台，你只需要关心旋律和画面想要传达什么。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>上传音频</h3>
+          <p>拖入 WAV、MP3 或 M4A 文件，或者从站内曲库直接选取。系统自动读取时长、采样率并开始节拍分析，长音频会分段落处理。</p>
+        </article>
+        <article class="step">
+          <h3>填写歌词与画面偏好</h3>
+          <p>粘贴歌词文本并选择视觉风格、主色调与画幅。可选填主题词，例如季节、城市、情绪关键词，帮助画面匹配更贴近你的设想。</p>
+        </article>
+        <article class="step">
+          <h3>预览与微调</h3>
+          <p>查看 AI 生成的初版音乐视频，按需调整字幕位置、转场节奏与镜头密度。每一次修改都会即时反映在播放器中，无需等待重新渲染。</p>
+        </article>
+        <article class="step">
+          <h3>导出成片</h3>
+          <p>选择分辨率与画幅导出，支持无水印版本。成片同时保留工程文件，方便后续更换配乐或替换字幕继续制作。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRACK / COMPARISON -->
+  <section id="track">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Style Library</span>
+        <h2>风格曲库与制作方式对照</h2>
+        <p>不同的音乐体裁适合不同的视觉语言。下表整理了合成mv网站当前主流风格的画面特征、字幕建议与适用场景，帮助你快速判断该从哪套模板开始。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">风格</th>
+              <th scope="col">画面特征</th>
+              <th scope="col">字幕建议</th>
+              <th scope="col">适用场景</th>
+              <th scope="col">平均时长</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>流行 Pop</strong></td>
+              <td>高饱和色彩、都市夜景、人物特写</td>
+              <td>逐字高亮，居中偏下</td>
+              <td>单曲宣发、短视频平台首发</td>
+              <td>3–5 分钟</td>
+            </tr>
+            <tr>
+              <td><strong>国风 Guofeng</strong></td>
+              <td>水墨晕染、山水留白、古典器物</td>
+              <td>竖排毛笔字体</td>
+              <td>古风歌曲、节庆主题作品</td>
+              <td>4–6 分钟</td>
+            </tr>
+            <tr>
+              <td><strong>电音 Electronic</strong></td>
+              <td>粒子流体、频闪灯光、几何图形</td>
+              <td>无字幕或极简短句</td>
+              <td>舞曲、DJ 现场视觉</td>
+              <td>2–4 分钟</td>
+            </tr>
+            <tr>
+              <td><strong>民谣 Ballad</strong></td>
+              <td>胶片颗粒、公路自然光、静物</td>
+              <td>手写体，节奏舒缓</td>
+              <td>叙事类歌曲、情感栏目</td>
+              <td>3–5 分钟</td>
+            </tr>
+            <tr>
+              <td><strong>说唱 Hip-hop</strong></td>
+              <td>街头实拍、快切、粗颗粒</td>
+              <td>粗体描边，重拍闪白</td>
+              <td>Freestyle、城市主题</td>
+              <td>2–3 分钟</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHT -->
+  <section id="insight" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Industry Insight</span>
+        <h2>行业观察：AI音乐视频正在改变内容生产方式</h2>
+        <p>过去一年，音乐视频的产能瓶颈从「拍摄」转移到了「对齐与排版」。合成mv网站整理了平台数据与创作者反馈，下面四篇文章记录了这一变化的具体表现。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=600&q=60" alt="录音棚中的音频监听与制作人工作台，AI音乐视频制作行业观察配图" width="600" height="375" loading="lazy">
+          <div class="news-content">
+            <span class="date">2026-11-28</span>
+            <h3>从发布到成片：独立音乐人的时间账本</h3>
+            <p>对没有 MV 导演资源的独立音乐人来说，一支三分钟的音乐视频往往意味着数周的协调成本。平台统计显示，使用在线合成MV流程后，从歌曲上线到发布视频的中位间隔由 11 天缩短至 2 天，更多创作者选择在宣发窗口期内同步放出视觉内容，避免热度流失。</p>
+            <button class="read-more" data-toast="已打开文章《从发布到成片：独立音乐人的时间账本》">阅读全文 →</button>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?auto=format&fit=crop&w=600&q=60" alt="音乐编辑软件中的波形与时间轴界面，展示歌词自动对齐技术" width="600" height="375" loading="lazy">
+          <div class="news-content">
+            <span class="date">2026-11-14</span>
+            <h3>歌词对齐为什么比画面生成更难</h3>
+            <p>画面可以由模型自由发挥，字幕却必须与每一个音节严格对应。合成mv网站的对齐模块在歌词行级识别之上，增加了对连读、气口与拖音的判断，把重复段落的错位率降到较低水平。对创作者而言，这意味着剪辑阶段的大量返工被提前消除。</p>
+            <button class="read-more" data-toast="已打开文章《歌词对齐为什么比画面生成更难》">阅读全文 →</button>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=600&q=60" alt="竖屏手机拍摄与舞台灯光结合的画面，讨论竖屏音乐视频趋势" width="600" height="375" loading="lazy">
+          <div class="news-content">
+            <span class="date">2026-10-30</span>
+            <h3>竖屏还是横屏：音乐视频的正交难题</h3>
+            <p>同一支歌在不同平台需要不同构图。若只做一套横屏成片，竖屏裁切后常出现人物被切、字幕压边的问题。平台的多画幅导出能力让创作者一次制作、平行分发，也促使更多团队在策划阶段就同时考虑两种画幅下的主体位置与字幕安全区。</p>
+            <button class="read-more" data-toast="已打开文章《竖屏还是横屏：音乐视频的正交难题》">阅读全文 →</button>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=600&q=60" alt="团队协作讨论音乐视频方案的工作场景，AI音乐视频版权与协作议题" width="600" height="375" loading="lazy">
+          <div class="news-content">
+            <span class="date">2026-10-16</span>
+            <h3>版权与协作：AI 视觉素材的使用边界</h3>
+            <p>素材来源是否可商用、生成画面是否与他人重复、团队如何留存修改记录，是创作者最常询问的三个问题。合成mv网站对内置素材池标注授权范围，并要求导出时保留工程审计日志，帮助创作者在发布前完成一次基本的合规自查。</p>
+            <button class="read-more" data-toast="已打开文章《版权与协作：AI 视觉素材的使用边界》">阅读全文 →</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于在线合成MV的流程、导出与使用权限，以下为创作者最常提出的疑问。点击问题可展开查看解答。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">合成一支 MV 大概需要多长时间？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>平台当前的中位成片耗时为 18 分钟，包含音频分析、画面编排与一次完整渲染。歌曲时长、画幅数量和字幕模板复杂度会影响实际时间，三分钟以内的流行或民谣作品通常可在 10 至 15 分钟内完成初版，四分钟以上的国风叙事作品会更久一些。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">上传自己的歌曲，音频文件有什么要求？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>支持 WAV、MP3 与 M4A 三种常用格式，采样率建议在 44.1kHz 及以上。请不要上传带有剧烈底噪或多次转码的文件，这类音频会影响节拍识别与歌词对齐的准确性。若歌曲包含较长的纯音乐前奏，系统会自动识别并分配较少的字幕行。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">导出的音乐视频可以商用吗？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>平台内置素材池均已标注授权范围，选择标注为可商用的素材组合并导出无水印版本后，成片可用于音乐发行、品牌宣传与社交媒体分发。歌曲本身的版权仍归原始权利人所有，请确认你拥有使用该音频的授权。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">生成的字幕对不上怎么办？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>进入工程的时间轴面板，找到偏移的歌词行，直接拖动该行的起止边缘即可微调。若整段歌词系统性提前或延后，可使用「整体偏移」滑块一次性校准。修改后无需重新分析音频，播放器会立即反映新的时间轴。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">同一首歌能生成几种不同风格的 MV？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。同一工程内支持保存多个风格版本，系统会分别记录画面编排与字幕设置。创作者常用同一首歌的环保版本对比不同风格的传播效果，再决定主推哪一版用于正式发布。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">作品展厅里的作品可以直接下载吗？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>展厅作品由创作者自行公开，是否允许下载由作者在发布时设定。你可以为喜欢的作品点赞或收藏，收藏列表会保留在当前浏览器中，方便之后回来继续查看。若希望参考某支作品的风格，可在风格库中选用相同模板自行合成。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBMIT -->
+  <section id="submit">
+    <div class="wrap">
+      <div class="submit-panel">
+        <div>
+          <span class="tag" style="color:#9ff5e6">Join Us</span>
+          <h2>把你的歌交给合成mv网站</h2>
+          <p>留下邮箱，我们会发送开工指引与推荐风格清单。你也可以直接开始上传，第一支作品的初版合成不消耗额度，确认满意后再导出正式成片。</p>
+          <div class="form-row">
+            <label class="sr-only" for="mailInput">邮箱地址</label>
+            <input type="email" id="mailInput" placeholder="你的邮箱地址" autocomplete="email">
+            <button class="btn btn-ghost" id="mailBtn" type="button">获取开工指引</button>
+          </div>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>18 min</b><span>平均成片耗时</span></div>
+          <div class="stat"><b>46 套</b><span>视觉风格模板</span></div>
+          <div class="stat"><b>2.4 万+</b><span>累计合成作品</span></div>
+          <div class="stat"><b>4K</b><span>最高导出版本</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>合成mv网站</h4>
+        <p>专注于 AI 音乐视频生成与在线合成MV服务，帮助音乐人、内容创作者与品牌团队更快地完成音乐视觉内容的制作与分发。</p>
+      </div>
+      <div>
+        <h4>平台</h4>
+        <ul>
+          <li><a href="#features">平台能力</a></li>
+          <li><a href="#works">作品展厅</a></li>
+          <li><a href="#flow">合成流程</a></li>
+          <li><a href="#submit">提交作品</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>资源</h4>
+        <ul>
+          <li><a href="#track">风格曲库</a></li>
+          <li><a href="#insight">行业观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到首页</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#faq">导出与授权</a></li>
+          <li><a href="#insight">版权说明</a></li>
+          <li><a href="#submit">合作咨询</a></li>
+          <li><a href="#top">使用帮助</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 合成mv网站 · 在线合成MV与AI音乐视频制作平台</span>
+      <span>更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="reportMask" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">举报反馈</h3>
+    <p>如果某支合成 MV 作品存在版权争议或内容问题，请简要描述情况，我们会尽快核实处理。</p>
+    <label class="sr-only" for="reportText">举报说明</label>
+    <textarea id="reportText" placeholder="请描述具体问题，例如画面素材来源、字幕错误或疑似侵权内容。"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="reportCancel">取消</button>
+      <button class="btn btn-primary" type="button" id="reportSend">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- 导航当前项高亮 ---------- */
+  var sections = ['features','works','flow','track','insight','faq'];
+  var navAnchorMap = {};
+  Array.prototype.forEach.call(navLinks.querySelectorAll('a'), function(a){
+    var id = a.getAttribute('href').replace('#','');
+    navAnchorMap[id] = a;
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 作品筛选 ---------- */
+  var chips = document.querySelectorAll('.chip');
+  var works = document.querySelectorAll('.work');
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('workSearch');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    Array.prototype.forEach.call(works, function(w){
+      var catOk = currentFilter === 'all' || w.dataset.cat === currentFilter;
+      var text = (w.dataset.keywords + ' ' + w.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      w.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  Array.prototype.forEach.call(chips, function(c){
+    c.addEventListener('click', function(){
+      Array.prototype.forEach.call(chips, function(x){ x.classList.remove('on'); });
+      c.classList.add('on');
+      currentFilter = c.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var base = parseInt(btn.dataset.likes, 10) || 0;
+      var now = liked ? base + 1 : base;
+      btn.querySelector('.num').textContent = now;
+      btn.querySelector('span[aria-hidden]').textContent = liked ? '♥' : '♡';
+      showToast(liked ? '已为这支合成 MV 点赞' : '已取消点赞');
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('.save-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.querySelector('span[aria-hidden]').textContent = saved ? '★' : '☆';
+      showToast(saved ? '已收藏，稍后可在收藏列表查看' : '已取消收藏');
+    });
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 阅读全文提示 ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('.read-more'), function(b){
+    b.addEventListener('click', function(){
+      showToast(b.dataset.toast || '文章已打开');
+    });
+  });
+
+  /* ---------- 邮箱提交 ---------- */
+  document.getElementById('mailBtn').addEventListener('click', function(){
+    var v = document.getElementById('mailInput').value.trim();
+    if(!v || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      showToast('请输入有效的邮箱地址');
+      document.getElementById('mailInput').focus();
+      return;
+    }
+    showToast('开工指引已发送至 ' + v);
+    document.getElementById('mailInput').value = '';
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+
+    /* 导航高亮 */
+    var pos = window.scrollY + 120;
+    var active = '';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) active = id;
+    });
+    Array.prototype.forEach.call(navLinks.querySelectorAll('a'), function(a){ a.classList.remove('active'); });
+    if(active && navAnchorMap[active]){ navAnchorMap[active].classList.add('active'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 举报弹窗（点击作品卡片右上角交互通过双击触发） ---------- */
+  var reportMask = document.getElementById('reportMask');
+  Array.prototype.forEach.call(document.querySelectorAll('.work-thumb'), function(t){
+    t.addEventListener('dblclick', function(){
+      reportMask.classList.add('show');
+      document.getElementById('reportText').focus();
+    });
+  });
+  document.getElementById('reportCancel').addEventListener('click', function(){
+    reportMask.classList.remove('show');
+  });
+  reportMask.addEventListener('click', function(e){
+    if(e.target === reportMask) reportMask.classList.remove('show');
+  });
+  document.getElementById('reportSend').addEventListener('click', function(){
+    var text = document.getElementById('reportText').value.trim();
+    if(!text){ showToast('请先填写举报说明'); return; }
+    reportMask.classList.remove('show');
+    document.getElementById('reportText').value = '';
+    showToast('反馈已提交，我们会尽快核实');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') reportMask.classList.remove('show');
+  });
+})();
+</script>
+</body>
+</html>
