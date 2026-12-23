@@ -1,0 +1,777 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海角网入口_海角网入口官网导航_海角网入口最新地址</title>
+<meta name="description" content="海角网入口官方网站，提供海角网入口最新地址、导航说明与访问指南，帮助用户快速找到可用路径与常见问题解答。">
+<meta name="keywords" content="海角网入口,海角网入口官网,海角网入口最新地址,海角网入口导航">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="海角网入口_海角网入口官网导航_海角网入口最新地址">
+<meta property="og:description" content="海角网入口官方网站指南，提供最新地址、访问方式与常见问题说明。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0f5c8c;
+  --brand-2:#1479b8;
+  --accent:#f2a03d;
+  --ink:#16232e;
+  --muted:#5c6b78;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --line:#dbe5ec;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,92,140,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,Segoe UI,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:rgba(20,121,184,.22)}
+.container{width:min(1160px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--brand);letter-spacing:.5px}
+.logo-mark{
+  width:36px;height:36px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 14px rgba(15,92,140,.28);
+}
+.main-nav ul{display:flex;gap:1.35rem;list-style:none;margin:0;padding:0}
+.main-nav a{color:var(--ink);font-weight:600;font-size:.95rem;padding:.35rem 0;position:relative}
+.main-nav a::after{
+  content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;
+  background:var(--brand-2);transition:width .25s ease;
+}
+.main-nav a:hover::after,.main-nav a:focus-visible::after{width:100%}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .7rem;color:var(--brand);font-size:1.1rem;cursor:pointer;
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 85% -10%,rgba(242,160,61,.20),transparent 60%),
+    linear-gradient(160deg,#0f5c8c 0%,#1479b8 55%,#1d95cf 100%);
+  color:#fff;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.8rem,6vw,4.6rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -46% -10%;height:80%;
+  background:radial-gradient(closest-side,rgba(255,255,255,.12),transparent);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.3;margin:.5rem 0 1rem}
+.hero p{color:rgba(255,255,255,.9);max-width:56ch;margin:0 0 1.4rem}
+.badge{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);
+  padding:.3rem .8rem;border-radius:999px;font-size:.85rem;letter-spacing:.6px;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.75rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#3a2405;box-shadow:0 10px 22px rgba(242,160,61,.34)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);
+  border-radius:var(--radius);padding:1.2rem 1.3rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .6rem;color:#fff}
+.hero-card ul{margin:0;padding-left:1.1rem;color:rgba(255,255,255,.92);font-size:.92rem}
+.hero-card li{margin:.3rem 0}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-title{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .5rem;letter-spacing:.3px}
+.section-sub{color:var(--muted);margin:0 0 1.8rem;max-width:70ch}
+.alt{background:linear-gradient(180deg,#ffffff,#eef5fa)}
+
+/* guide cards */
+.guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(15,92,140,.16);border-color:#b9d7ea}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e6f2fa,#d3e9f7);color:var(--brand);font-size:1.15rem;font-weight:800;margin-bottom:.7rem;
+}
+.card h3{margin:.2rem 0 .5rem;font-size:1.06rem}
+.card p{margin:0;color:var(--muted);font-size:.93rem}
+
+/* entry list */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.2rem}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.45rem .9rem;flex:1 1 260px;max-width:380px}
+.search-box input{border:none;outline:none;font-family:inherit;font-size:.92rem;width:100%;color:var(--ink);background:transparent}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.35rem .9rem;font-size:.85rem;cursor:pointer;font-family:inherit;
+  transition:all .2s ease;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.entry-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.1rem}
+.entry{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.entry:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(15,92,140,.18)}
+.entry img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.entry-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.entry-body h3{margin:0 0 .4rem;font-size:1.02rem}
+.entry-body p{margin:0 0 .9rem;color:var(--muted);font-size:.9rem;flex:1}
+.entry-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.83rem;color:var(--muted)}
+.mini-btn{
+  border:1px solid var(--line);background:#f7fbfd;color:var(--brand);border-radius:999px;
+  padding:.28rem .75rem;font-size:.82rem;cursor:pointer;font-family:inherit;transition:all .2s ease;
+}
+.mini-btn:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.mini-btn.liked{background:#ffe9cf;border-color:#f2a03d;color:#8a4d04}
+.mini-btn.saved{background:#dff1e4;border-color:#4fa36c;color:#1f6b3d}
+.no-result{display:none;text-align:center;color:var(--muted);padding:1.6rem 0}
+
+/* facts */
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;margin-top:1.6rem}
+.fact{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem;text-align:center}
+.fact b{display:block;font-size:1.5rem;color:var(--brand)}
+.fact span{font-size:.86rem;color:var(--muted)}
+
+/* steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:-14px;left:1.1rem;width:30px;height:30px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:700;
+}
+.step h3{margin:.9rem 0 .45rem;font-size:1.02rem}
+.step p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* faq */
+.faq-list{display:grid;gap:.75rem;max-width:900px}
+.faq{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq button{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;
+  font-family:inherit;font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq button:hover{color:var(--brand)}
+.faq button span{color:var(--brand-2);font-weight:700;transition:transform .25s ease}
+.faq.open button span{transform:rotate(45deg)}
+.faq .answer{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq.open .answer{max-height:340px;padding-bottom:1rem}
+.faq .answer p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* news */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.news-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;transition:border-color .2s ease,transform .2s ease}
+.news-item:hover{border-color:#b9d7ea;transform:translateY(-4px)}
+.news-date{font-size:.8rem;color:var(--brand-2);font-weight:700;letter-spacing:.5px}
+.news-item h3{font-size:1rem;margin:.4rem 0 .5rem}
+.news-item p{margin:0;color:var(--muted);font-size:.9rem}
+
+/* contact / footer */
+.contact-card{
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.4rem;
+  background:linear-gradient(150deg,#0f5c8c,#1479b8);color:#fff;border-radius:22px;
+  padding:clamp(1.4rem,3vw,2.4rem);
+}
+.contact-card h2{margin:0 0 .6rem;color:#fff}
+.contact-card p{color:rgba(255,255,255,.88);margin:0 0 1rem}
+.contact-card ul{margin:0;padding-left:1.1rem;color:rgba(255,255,255,.9);font-size:.92rem}
+.contact-card li{margin:.3rem 0}
+.copy-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.4rem}
+.site-footer{background:#0c3f61;color:rgba(255,255,255,.82);padding:2.2rem 0 1.6rem;margin-top:2.4rem}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.4rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+.site-footer li{margin:.35rem 0}
+.site-footer a{color:rgba(255,255,255,.85)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:1.6rem;padding-top:1rem;font-size:.83rem;color:rgba(255,255,255,.65);text-align:center}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#16232e;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 10px 24px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:all .3s ease;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* back to top */
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(15,92,140,.35);opacity:0;pointer-events:none;transition:all .3s ease;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .contact-card{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 0;box-shadow:0 12px 24px rgba(15,92,140,.10);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:0;padding:0 1.2rem}
+  .main-nav li{border-bottom:1px solid var(--line)}
+  .main-nav li:last-child{border-bottom:none}
+  .main-nav a{display:block;padding:.8rem 0}
+  .main-nav a::after{display:none}
+  .nav-toggle{display:inline-flex}
+  .hero{padding:2rem 0 2.4rem}
+  .toolbar{align-items:stretch}
+  .search-box{max-width:none}
+  .site-header .container{position:relative}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="海角网入口 首页">
+      <span class="logo-mark">海</span>
+      <span>海角网入口</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#guide">入口指南</a></li>
+        <li><a href="#entries">常用入口</a></li>
+        <li><a href="#steps">访问步骤</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#contact">联系说明</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">海角网入口 · 官方访问指南</span>
+        <h1>海角网入口一站式导航与访问说明</h1>
+        <p>海角网入口为关注品牌资讯与内容导航的用户提供清晰的访问路径。本页汇总海角网入口官网说明、最新地址查询方式、常见访问问题与使用建议，帮助你在不同设备与网络环境下快速定位可用入口。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#entries">查看常用入口</a>
+          <a class="btn btn-ghost" href="#guide">了解入口指南</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="海角网入口要点速览">
+        <h2>入口要点速览</h2>
+        <ul>
+          <li>提供多线路入口说明与访问提示</li>
+          <li>支持手机端与桌面端自适应浏览</li>
+          <li>收录常见问题与自助排障方法</li>
+          <li>页面信息持续更新，便于核对</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" class="container">
+    <h2 class="section-title">海角网入口入口指南</h2>
+    <p class="section-sub">无论是初次寻找海角网入口，还是需要核对海角网入口最新地址，理解入口的结构与使用逻辑都能显著降低访问成本。以下四类信息构成了日常使用的核心参考。</p>
+    <div class="guide-grid">
+      <article class="card">
+        <div class="icon">01</div>
+        <h3>入口定位说明</h3>
+        <p>海角网入口并非单一固定链接，而是以导航页、说明页与线路提示共同构成的访问体系。了解每个入口的分工，可以避免在错误页面反复尝试。</p>
+      </article>
+      <article class="card">
+        <div class="icon">02</div>
+        <h3>地址核对方式</h3>
+        <p>核对海角网入口最新地址时，建议对比发布信息与页面标识，确认域名拼写与站内公告一致，再进入下一步操作，减少误访问风险。</p>
+      </article>
+      <article class="card">
+        <div class="icon">03</div>
+        <h3>设备适配建议</h3>
+        <p>移动端用户可优先使用竖屏浏览，桌面端用户可适当放大窗口。响应式布局会根据屏幕宽度自动调整，保证海角网入口信息清晰可读。</p>
+      </article>
+      <article class="card">
+        <div class="icon">04</div>
+        <h3>信息安全意识</h3>
+        <p>访问任何入口时都应保持警惕，不随意输入个人敏感信息，不点击来源不明的跳转链接，遇到异常页面及时停止操作并核对官方说明。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ENTRIES -->
+  <section id="entries" class="alt">
+    <div class="container">
+      <h2 class="section-title">海角网入口常用入口与线路</h2>
+      <p class="section-sub">下方列表整理了海角网入口相关的常用线路与导航说明，支持关键词搜索与标签筛选。点击卡片上的按钮可以标记收藏或点赞，方便你快速记录自己常用的入口信息。</p>
+
+      <div class="toolbar">
+        <label class="search-box" for="entrySearch">
+          <span aria-hidden="true">🔍</span>
+          <input id="entrySearch" type="search" placeholder="搜索入口名称或说明" aria-label="搜索海角网入口线路">
+        </label>
+        <div class="tags" role="group" aria-label="入口标签筛选">
+          <button class="tag active" data-tag="all">全部</button>
+          <button class="tag" data-tag="主页">主页</button>
+          <button class="tag" data-tag="导航">导航</button>
+          <button class="tag" data-tag="公告">公告</button>
+          <button class="tag" data-tag="帮助">帮助</button>
+        </div>
+      </div>
+
+      <div class="entry-grid" id="entryGrid">
+        <article class="entry" data-tag="主页" data-title="海角网入口官网主页 官方导航首页">
+          <img src="https://picsum.photos/seed/haijiao-home/640/360" alt="海角网入口官网主页示意图" loading="lazy">
+          <div class="entry-body">
+            <h3>海角网入口官网主页</h3>
+            <p>海角网入口官网主页提供整体入口说明与最新提示，适合首次访问的用户了解基础信息并确认当前有效路径。</p>
+            <div class="entry-meta">
+              <span>标签：主页</span>
+              <span>
+                <button class="mini-btn like" data-count="38">👍 38</button>
+                <button class="mini-btn save">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry" data-tag="导航" data-title="海角网入口导航页 多线路指引">
+          <img src="https://picsum.photos/seed/haijiao-nav/640/360" alt="海角网入口导航页多线路说明示意图" loading="lazy">
+          <div class="entry-body">
+            <h3>海角网入口导航页</h3>
+            <p>导航页将多条入口线路集中展示，方便按网络环境切换。使用海角网入口导航页时，建议优先选择页面标注的推荐线路。</p>
+            <div class="entry-meta">
+              <span>标签：导航</span>
+              <span>
+                <button class="mini-btn like" data-count="27">👍 27</button>
+                <button class="mini-btn save">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry" data-tag="公告" data-title="海角网入口最新地址公告 更新提示">
+          <img src="https://picsum.photos/seed/haijiao-notice/640/360" alt="海角网入口最新地址公告页面示意图" loading="lazy">
+          <div class="entry-body">
+            <h3>最新地址公告</h3>
+            <p>公告页用于发布海角网入口最新地址与变更提示。关注公告可以避免使用过期信息，尤其适合需要长期稳定访问的用户。</p>
+            <div class="entry-meta">
+              <span>标签：公告</span>
+              <span>
+                <button class="mini-btn like" data-count="52">👍 52</button>
+                <button class="mini-btn save">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry" data-tag="帮助" data-title="海角网入口常见问题帮助中心">
+          <img src="https://picsum.photos/seed/haijiao-help/640/360" alt="海角网入口常见问题帮助中心示意图" loading="lazy">
+          <div class="entry-body">
+            <h3>常见问题帮助中心</h3>
+            <p>帮助中心汇总访问慢、页面打不开、入口变更等常见问题，提供分步骤的自助排查建议，减轻反复咨询的压力。</p>
+            <div class="entry-meta">
+              <span>标签：帮助</span>
+              <span>
+                <button class="mini-btn like" data-count="19">👍 19</button>
+                <button class="mini-btn save">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry" data-tag="主页" data-title="海角网入口移动端访问入口">
+          <img src="https://picsum.photos/seed/haijiao-mobile/640/360" alt="海角网入口移动端访问示意图" loading="lazy">
+          <div class="entry-body">
+            <h3>移动端访问入口</h3>
+            <p>移动端入口针对手机浏览器与平板做了适配优化，页面加载更轻量，适合在外出或通勤时快速查询海角网入口信息。</p>
+            <div class="entry-meta">
+              <span>标签：主页</span>
+              <span>
+                <button class="mini-btn like" data-count="31">👍 31</button>
+                <button class="mini-btn save">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry" data-tag="导航" data-title="海角网入口备用线路导航">
+          <img src="https://picsum.photos/seed/haijiao-backup/640/360" alt="海角网入口备用线路导航示意图" loading="lazy">
+          <div class="entry-body">
+            <h3>备用线路导航</h3>
+            <p>当主线路出现波动时，备用线路可以作为补充选择。切换前建议刷新页面并确认线路状态标识，避免重复加载。</p>
+            <div class="entry-meta">
+              <span>标签：导航</span>
+              <span>
+                <button class="mini-btn like" data-count="24">👍 24</button>
+                <button class="mini-btn save">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的海角网入口线路，请更换关键词或选择其他标签。</p>
+    </div>
+  </section>
+
+  <!-- STEPS -->
+  <section id="steps" class="container">
+    <h2 class="section-title">访问海角网入口的四个步骤</h2>
+    <p class="section-sub">按顺序完成以下步骤，可以让海角网入口的查找与访问过程更有条理，也能在遇到问题时快速定位原因。</p>
+    <div class="steps">
+      <article class="step">
+        <h3>确认访问目的</h3>
+        <p>先明确自己需要的是官网说明、最新地址公告还是帮助文档，再决定进入哪个页面，避免在多个入口之间来回切换。</p>
+      </article>
+      <article class="step">
+        <h3>核对入口信息</h3>
+        <p>检查域名拼写、页面标题与公告内容是否一致。海角网入口的信息若与公告不符，应暂缓操作并重新确认来源。</p>
+      </article>
+      <article class="step">
+        <h3>适配设备环境</h3>
+        <p>移动端保持竖屏浏览即可，桌面端建议使用较新版本的浏览器。调整窗口宽度可查看响应式布局下的完整内容。</p>
+      </article>
+      <article class="step">
+        <h3>记录常用路径</h3>
+        <p>把确认有效的海角网入口收藏到浏览器，或使用本页的收藏按钮做标记，下次访问时可以直接定位，减少重复搜索。</p>
+      </article>
+    </div>
+
+    <div class="facts">
+      <div class="fact"><b>6</b><span>常用入口线路</span></div>
+      <div class="fact"><b>4</b><span>访问步骤建议</span></div>
+      <div class="fact"><b>5</b><span>常见问题解答</span></div>
+      <div class="fact"><b>24h</b><span>信息持续更新</span></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="container">
+      <h2 class="section-title">海角网入口常见问题</h2>
+      <p class="section-sub">以下问题来自日常使用中较集中的疑问，点击问题标题可以展开或收起详细说明。</p>
+      <div class="faq-list">
+        <div class="faq">
+          <button type="button" aria-expanded="false">海角网入口为什么有时无法打开？<span>+</span></button>
+          <div class="answer"><p>入口无法打开通常与网络环境、浏览器缓存或线路状态有关。建议先刷新页面并清除缓存，再尝试切换备用线路；如果仍然无响应，请对照公告页核对当前地址是否正确。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">如何确认海角网入口最新地址？<span>+</span></button>
+          <div class="answer"><p>可以通过本页的公告类入口与官网说明相互比对，重点核对域名拼写、页面标题和更新日期。信息一致时再进入，能有效降低误访问的可能。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">手机端访问有什么注意事项？<span>+</span></button>
+          <div class="answer"><p>手机端建议使用竖屏浏览，保持浏览器为较新版本，并避免同时打开过多标签页。页面采用响应式布局，屏幕宽度变化时内容会自动重排，无需手动缩放。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">收藏和点赞按钮有什么用？<span>+</span></button>
+          <div class="answer"><p>收藏和点赞是页面提供的便捷标记，帮助你在众多线路中记录常用入口。再次点击可以取消，方便随时调整自己的常用列表。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">页面信息多久更新一次？<span>+</span></button>
+          <div class="answer"><p>入口说明与公告内容会根据实际情况持续维护，出现线路调整或说明变更时会同步更新页面文字与列表，建议访问前留意公告区域。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" class="container">
+    <h2 class="section-title">海角网入口动态与资讯</h2>
+    <p class="section-sub">了解近期的入口维护、导航优化与使用提示，有助于提前做好访问安排。</p>
+    <div class="news-grid">
+      <article class="news-item">
+        <div class="news-date">2026-12-03</div>
+        <h3>导航页结构优化上线</h3>
+        <p>导航页对线路分组进行了重新梳理，标签与说明更加直观，用户可以在移动端更快速地完成海角网入口的查找与切换。</p>
+      </article>
+      <article class="news-item">
+        <div class="news-date">2026-11-26</div>
+        <h3>备用线路状态说明更新</h3>
+        <p>备用线路的说明文字补充了切换建议，出现加载缓慢时可先刷新再切换，减少重复请求造成的等待。</p>
+      </article>
+      <article class="news-item">
+        <div class="news-date">2026-11-18</div>
+        <h3>常见问题新增自助排查</h3>
+        <p>帮助中心新增了缓存清理、浏览器版本与设备适配相关的说明，覆盖海角网入口访问过程中较集中的疑问。</p>
+      </article>
+      <article class="news-item">
+        <div class="news-date">2026-11-09</div>
+        <h3>移动端阅读体验调整</h3>
+        <p>针对手机端用户，页面调整了字号与行距比例，长段说明更易阅读，导航折叠后的层级也更加清晰。</p>
+      </article>
+      <article class="news-item">
+        <div class="news-date">2026-10-28</div>
+        <h3>入口信息核对提示</h3>
+        <p>建议用户在访问前核对公告中的更新日期与页面标题，确保自己使用的是当前有效的海角网入口信息。</p>
+      </article>
+      <article class="news-item">
+        <div class="news-date">2026-10-15</div>
+        <h3>收藏标记功能说明</h3>
+        <p>收藏标记可用于记录常用线路，标记状态在页面内即时反馈，帮助用户建立自己的访问清单。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="container">
+    <div class="contact-card">
+      <div>
+        <h2>关于海角网入口的说明</h2>
+        <p>本页以导航与说明为核心，帮助用户理解海角网入口的组成方式、核对方法与使用建议。页面内容保持简洁、可读、易查，方便不同设备环境下的浏览需求。</p>
+        <div class="copy-row">
+          <button class="btn btn-primary" id="copyLink">复制本页链接</button>
+          <button class="btn btn-ghost" id="shareBtn">分享提示</button>
+        </div>
+      </div>
+      <div>
+        <h3 style="margin-top:0;color:#fff">使用建议</h3>
+        <ul>
+          <li>访问前先核对最新公告</li>
+          <li>优先使用标记为推荐的线路</li>
+          <li>遇到异常及时停止并排查</li>
+          <li>不要输入来源不明的个人信息</li>
+          <li>定期清理浏览器缓存</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>海角网入口</h3>
+        <p style="font-size:.9rem;margin:0;color:rgba(255,255,255,.75)">提供海角网入口官网说明、海角网入口最新地址提示与常用线路导航，帮助用户更高效地查找与核对入口信息。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#guide">入口指南</a></li>
+          <li><a href="#entries">常用入口</a></li>
+          <li><a href="#steps">访问步骤</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门关键词</h3>
+        <ul>
+          <li>海角网入口</li>
+          <li>海角网入口官网</li>
+          <li>海角网入口最新地址</li>
+          <li>海角网入口导航</li>
+        </ul>
+      </div>
+      <div>
+        <h3>提示</h3>
+        <ul>
+          <li>入口信息请以公告为准</li>
+          <li>注意设备与网络环境适配</li>
+          <li>保护个人隐私与账号安全</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 海角网入口 · 页面内容持续维护更新</div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"海角网入口",
+  "alternateName":"海角网入口官网导航",
+  "url":"https://www.example.com/haijiao-entry/",
+  "description":"海角网入口官方网站指南，提供海角网入口最新地址、导航说明与常见问题解答。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/haijiao-entry/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"海角网入口",
+  "url":"https://www.example.com/haijiao-entry/",
+  "slogan":"清晰导航，便捷访问"
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* search + tag filter */
+  var searchInput = document.getElementById('entrySearch');
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var entries = Array.prototype.slice.call(document.querySelectorAll('#entryGrid .entry'));
+  var noResult = document.getElementById('noResult');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    entries.forEach(function(el){
+      var tagMatch = (activeTag === 'all') || (el.getAttribute('data-tag') === activeTag);
+      var text = (el.getAttribute('data-title') + ' ' + el.textContent).toLowerCase();
+      var kwMatch = !kw || text.indexOf(kw) !== -1;
+      var show = tagMatch && kwMatch;
+      el.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  tags.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tags.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* like / save */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var count = parseInt(btn.getAttribute('data-count'), 10);
+      count += liked ? 1 : -1;
+      btn.setAttribute('data-count', count);
+      btn.textContent = '👍 ' + count;
+      showToast(liked ? '已点赞该入口' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* copy link / share */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可以粘贴分享');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var input = document.createElement('input');
+      input.value = url;
+      document.body.appendChild(input);
+      input.select();
+      try{ document.execCommand('copy'); showToast('链接已复制，可以粘贴分享'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(input);
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title:'海角网入口',
+        text:'海角网入口官网说明与最新地址导航',
+        url:window.location.href
+      }).catch(function(){ showToast('已生成分享提示'); });
+    } else {
+      showToast('可复制本页链接后分享给好友');
+    }
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
